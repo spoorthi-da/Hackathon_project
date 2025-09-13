@@ -1,0 +1,11 @@
+SerialNo,Model,Owner,Status,PurchaseDate,Department,Location
+L1234,Dell XPS,Ravi,Active,2023-01-15,Engineering,Office A
+L1235,MacBook Pro,Anya,Active,2022-11-20,Design,Office B
+L1236,HP Elite,–,InStore,2021-06-10,IT,Storage
+L1237,Dell Latitude,Bob,Active,2023-03-10,Marketing,Office C
+L1238,Lenovo ThinkPad,Alice,Active,2022-12-05,Finance,Office A
+L1239,MacBook Air,Charlie,Active,2023-02-20,Sales,Remote
+L1240,Dell Inspiron,David,Inactive,2020-08-15,HR,Storage
+L1241,HP Pavilion,Eve,Active,2023-01-30,Operations,Office B
+L1242,Surface Laptop,Frank,Active,2022-10-10,Engineering,Office A
+L1243,MacBook Pro,Grace,Active,2023-04-05,Design,Office C
